@@ -71,7 +71,7 @@ img{display:block;width:100%;height:auto}
 .loading .bar{transform:translateY(calc(100vh - 2 * var(--m) - var(--bar)))}
 .loading .bar .strip{clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
 .loading .bar .strip>*{opacity:0}
-.loading main,.loading .tool{opacity:0}
+.loading main{opacity:0}
 .curtain{position:fixed;inset:0;z-index:100;background:var(--night);transform:translateY(100%);pointer-events:none}
 .entering .curtain{transform:none}
 
@@ -196,15 +196,6 @@ input[type=range]::-moz-range-thumb{width:10px;height:20px;border:0;border-radiu
 .mine .pic img{object-fit:contain;object-position:0 0}
 .qa{row-gap:var(--s3)}
 
-/* ---------- the review tool: the grid button ---------- */
-.tool{position:fixed;z-index:120;bottom:var(--m);left:var(--m);display:flex;gap:1px;height:20px;color:#f4f4f4;user-select:none}
-.tool button,.tool span{height:100%;display:flex;align-items:center;background:var(--ink);padding-inline:var(--s1);white-space:nowrap;color:var(--inv);transition:color .2s,background-color .2s}
-.tool button:hover{color:var(--paper)}
-.tool button[aria-pressed=true]{background:#e4003a;color:#fff}
-.tool .key{color:var(--paper);gap:var(--s1)}
-.tool .key b{font-weight:400;display:inline-flex;align-items:center;gap:4px}
-.tool .key i{width:8px;height:8px;display:block}
-.gridlines{position:fixed;inset:0;width:100%;height:100%;z-index:110;pointer-events:none}
 
 /* ---------- phone ---------- */
 @media (max-width:900px){
